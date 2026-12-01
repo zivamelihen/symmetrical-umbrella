@@ -5,6 +5,9 @@
 \usepackage{lmodern}
 
 \usepackage{amsmath,amsfonts}
+\usepackage{dsfont}
+\usepackage[OT1]{fontenc}
+\usepackage{amssymb}
 
 \setlength{\parindent}{0mm}
 
@@ -19,21 +22,21 @@
 
 \begin{enumerate}
 \item
-Poišči preneksno obliko formule ??.
+Poišči preneksno obliko formule \(\exists x: P(x) \wedge \forall x : Q(x) \Rightarrow \forall x : R(x) \).
 
 \item
-Definiramo množici ?? in ??.
+Definiramo množici \(A = [2,5]\) in \(B = \{0,1,2,3,4,\dots \}\).
 V ravnino nariši:
 \begin{enumerate}
-\item ??
-\item ??
+\item (a) \(A \cap B \times \emptyset\)
+\item (b) \((A \cup B)^c \times \mathbb{R}\)
 \end{enumerate}
 
 \item
 Dokaži:
 \begin{itemize}
-\item ??
-\item ??
+\item \((A \Rightarrow B) \sim (\neg B \Rightarrow \neg A)\)
+\item \(\neg(A \vee B) \sim \neg A \wedge \neg B\)
 \end{itemize}
 \end{enumerate}
 
@@ -41,50 +44,53 @@ Dokaži:
 
 \begin{enumerate}
 \item
-Pokaži, da je funkcija ?? enakomerno zvezna na ??.
+Pokaži, da je funkcija \(x \mapsto \sqrt{x}\) enakomerno zvezna na \([0, \infty]\).
 
 \item
 Katero krivuljo določa naslednji parametrični zapis?
 % Pomagajte si z dokumentacijo o razmikih v matematičnem načinu:
 % https://www.overleaf.com/learn/latex/Spacing_in_math_mode
 \[
-x(t) = a \cos t, ?? % tu manjka ukaz za presledek
-y(t) = b \sin t, ?? % tu manjka ukaz za presledek
+x(t) = a \cos t,  \qquad% tu manjka ukaz za presledek
+y(t) = b \sin t,  \qquad% tu manjka ukaz za presledek
 t \in [0, 2 \pi]
 \]
 
 \item
-Pokaži, da ima ?? inverzno funkcijo in izračunaj ??.
+Pokaži, da ima \(f(x) = 3x + \sin(2x)\) inverzno funkcijo in izračunaj \((f^{-1})'(3\pi)\).
 
 \item
 Izračunaj integral
 % V rešitvi je integral zapisan v vrstičnem načinu, a v prikaznem slogu.
 % To dosežete tako, da v matematičnem načinu najprej uporabite ukaz displaystyle.
 % Pred dx je presledek: pravi ukaz je \,
-??
+\(
+    \displaystyle 
+    \int \frac{2+\sqrt{x+1}}{(x+1)^2-\sqrt{x+1}} \ dx 
+\)
 % \frac{2+\sqrt{x+1}}{(x+1)^2-\sqrt{x+1}}
 
 \item
 Naj bo \(g\) zvezna funkcija. Ali posplošeni integral
-??
+\(\int_{0}^{1} \frac{g(x)}{x^2} \ dx\)
 konvergira ali divergira? Utemelji.
 
 \item
 S Taylorjevo formulo pokaži, da v okolici točke \(0\) velja
-??
+\[\sin x = x - \frac{x^3}{3!} + \mathcal{O}(x^5).\]
 \end{enumerate}
 
 \section*{Kompleksna števila}
 
 \begin{enumerate}
 \item
-Naj bo \(z\) kompleksno število, \(z \ne 1\) in ??.
+Naj bo \(z\) kompleksno število, \(z \ne 1\) in \(|z| = 1\).
 Dokaži, da je število \( i \, \frac{z+1}{z-1} \) realno.
 
 \item
 Poenostavi izraz:
 % V rešitvi so notranji ulomki zapisani z ukazom dfrac.
-??
+\[\frac{\frac{3+i}{2-2i}+\frac{7i}{1-i}}{1+ \frac{i-1}{4}- \frac{5}{2-3i}}\]
 \end{enumerate}
 
 \section*{Zaporedja, vrste in limite}
@@ -92,16 +98,20 @@ Poenostavi izraz:
 \begin{enumerate}
 \item
 Z indukcijo dokaži, da za vsako naravno število \(n\) velja
-??
+\[
+    \sum_{i=1}^{n} i^2 = \frac{n(n+1)(2n+1)}{6}.
+\]
 
 \item
-Naj bo ?? absolutno konvergentna vrsta in \(a_n \ne -1\).
+Naj bo \(\sum_{n=1}^{\infty}a_n\) absolutno konvergentna vrsta in \(a_n \ne -1\).
 Dokaži, da je tudi vrsta \(\sum_{n=1}^\infty \frac{a_n}{1+a_n}\)
 absolutno konvergentna.
 
 \item
 Izračunaj limito
-??
+\[
+    \lim_{x \to \infty}(\sin \sqrt{x + 1} - \sin \sqrt{x}).
+\]
 
 \item
 Za dani zaporedji preveri, ali sta konvergentni.
@@ -110,19 +120,27 @@ Za dani zaporedji preveri, ali sta konvergentni.
 % b_n = \sin(\sin(\dots(\sin 1)\dots))
 % Zaviti oklepaj pod izrazom naredi ukaz underbrace: \underbrace{izraz}_{napis}.
 % Besedilo v napisu napišite z ukazom text, presledek pred njim pa z znakom ~.
-??
+\[
+  a_n = \underbrace{\sqrt{2+\sqrt{2+\dots+\sqrt{2}}}}_{n ~\text{korenov}} \qquad
+  b_n = \underbrace{\sin(\sin(\dots(\sin 1)\dots))}_{n ~\text{sinusov}}  
+\]
 \end{enumerate}
 
 \section*{Algebra}
 
 \begin{enumerate}
 \item
-Vektorja ??
+Vektorja \(\vec{c} = \vec{a} + 2 \vec{b}\) in \(\vec{d} = \vec{a} - \vec{b}\)
 sta pravokotna in imata dolžino 1. Določi kot med vektorjema \(\vec{a}\) in \(\vec{b}\).
 
 \item
 Izračunaj
-??
+\[
+\begin{pmatrix}
+1 & 2 & 3 & 4 & 5 & 6 \\
+4 & 5 & 2 & 6 & 3 & 1
+\end{pmatrix}^{-2000}
+\]
 % 1 2 3 4 5 6
 % 4 5 2 6 3 1
 \end{enumerate}
@@ -132,7 +150,19 @@ Izračunaj
 Izračunaj naslednjo determinanto \(2n \times 2n\), ki ima na neoznačenih mestih ničle.
 % Prazna mesta v determinanti dobite tako, da med znakoma & ne napišete ničesar.
 % Pike naredijo ukazi cdots (vodoravne), vdots (navpične) in ddots (poševne).
-??
+\[
+\begin{vmatrix}
+    1 & & & & 1 & & &  \\
+    & 2 & & & 2 & & & \\
+    & & \ddots & & \vdots & & & \\
+    & & & n-1 & n-1 & & & \\
+    1 & 2 & \cdots & n-1 & n & n+1 & n+2 & \cdots & 2n \\
+    & & & & n+1 & n+1 & & & \\
+    & & & & n+2 & & n+2 & & \\
+    & & & & \vdots & & & \ddots & \\
+    & & & & 2n & & & & 2n
+\end{vmatrix}
+\]
 % 1  1
 % 2  2
 %
@@ -148,19 +178,25 @@ Izračunaj naslednjo determinanto \(2n \times 2n\), ki ima na neoznačenih mesti
 Naj bo
 % Definiciji množic G in H sta v rešitvi poravnani pri enačaju, z okoljem align*.
 % Zavita oklepaja napišete kot \{ in \}, presledek za podpičjem pa z ukazom \;
-??
+\begin{align*}
+   G &= \{z \in \mathbb{C}; z = 2^k (\cos(m \pi \sqrt{2}) + i \sin(m \pi \sqrt{2})), k, m \in \mathbb{Z}\} \\
+   H &= \{(x,y) \in \mathbb{R}^2; x, y \in \mathbb{Z}\}
+\end{align*}
+
 \begin{enumerate}
 \item
-Pokaži, da je \(G\) podgrupa v grupi ??
+Pokaži, da je \(G\) podgrupa v grupi \( (\mathbb{C} \backslash \{0\}, \cdot)\)
 neničelnih kompleksnih števil za običajno množenje.
 
 \item
-Pokaži, da je \(H\) podgrupa v aditivni grupi ??
+Pokaži, da je \(H\) podgrupa v aditivni grupi \( (\mathbb{R}^2 , +)\)
 ravninskih vektorjev za običajno seštevanje po komponentah.
 
 \item
 Pokaži, da je preslikava \(f:H\to G\), podana s pravilom
-??
+\[
+    (x,y) \mapsto 2^x(\cos(y \pi \sqrt{2}) + i \sin (y \pi \sqrt{2}))
+\]
 izomorfizem grup \(G\) in \(H\).
 \end{enumerate}
 
